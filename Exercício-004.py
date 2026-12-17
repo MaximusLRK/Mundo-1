@@ -1,0 +1,10 @@
+#practicing a.is functions
+a = input('Type something: ')
+print (f'The primitive type is {type(a)}')
+print (f'There are only blank spaces? {a.isspace()}')
+print (f'It is a number? {a.isdecimal()}')
+print (f'It is alphabetical? {a.isalpha()}')
+print (f'It is alphanumeric? {a.isalnum()}')
+print (f'It is in uppercase? {a.isupper()}')
+print (f'It is in lowercase? {a.islower()}')
+print (f'It is write in cappital letters? {a.istitle()}')
